@@ -69,6 +69,50 @@ Executive-level risk and compliance reporting mockup.
 
 ---
 
+## Repository Structure
+
+```text
+Cybersecurity-GRC-Portfolio/
+├── README.md
+├── GRC-Dashboard/
+│   ├── README.md
+│   ├── dashboard-metrics.xlsx
+│   ├── dashboard-mockup.png
+│   └── executive-summary.md
+├── Incident-Response-Governance/
+│   ├── README.md
+│   ├── incident-response-plan.md
+│   ├── lessons-learned-template.md
+│   ├── raci-matrix.xlsx
+│   └── severity-matrix.xlsx
+├── ISO27001-Risk-Assessment/
+│   ├── README.md
+│   ├── asset-inventory.xlsx
+│   ├── risk-matrix.png
+│   ├── risk-register.xlsx
+│   └── risk-treatment-plan.xlsx
+├── NIST-CSF-Gap-Assessment/
+│   ├── README.md
+│   ├── current-state-assessment.xlsx
+│   ├── gap-report.md
+│   └── remediation-roadmap.xlsx
+├── Security-Policy-Library/
+│   ├── README.md
+│   ├── Acceptable-Use-Policy.md
+│   ├── Access-Control-Policy.md
+│   ├── Data-Classification-Policy.md
+│   ├── Incident-Response-Policy.md
+│   ├── Password-Policy.md
+│   └── Vendor-Management-Policy.md
+└── Third-Party-Risk-Management/
+    ├── README.md
+    ├── vendor-findings-report.md
+    ├── vendor-questionnaire.md
+    └── vendor-risk-register.xlsx
+```
+
+---
+
 ## Disclaimer
 
 Bluebird Tech is a fictional organization created solely for portfolio and educational purposes.
